@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 350" fill="none">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF6B6B;stop-opacity:0.12"/>
+      <stop offset="100%" style="stop-color:#4ECDC4;stop-opacity:0.12"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF6B6B"/>
+      <stop offset="100%" style="stop-color:#ee5a5a"/>
+    </linearGradient>
+    <linearGradient id="g3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4ECDC4"/>
+      <stop offset="100%" style="stop-color:#45b7aa"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="sh"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#000" flood-opacity="0.1"/></filter>
+  </defs>
+  <rect width="500" height="350" rx="16" fill="url(#g1)"/>
+  <!-- Grid -->
+  <g stroke="#FF6B6B" stroke-opacity="0.05" stroke-width="0.5">
+    <line x1="0" y1="70" x2="500" y2="70"/><line x1="0" y1="140" x2="500" y2="140"/>
+    <line x1="0" y1="210" x2="500" y2="210"/><line x1="0" y1="280" x2="500" y2="280"/>
+    <line x1="100" y1="0" x2="100" y2="350"/><line x1="200" y1="0" x2="200" y2="350"/>
+    <line x1="300" y1="0" x2="300" y2="350"/><line x1="400" y1="0" x2="400" y2="350"/>
+  </g>
+  <!-- Decimal grid (visualizing decimal place) -->
+  <g transform="translate(60,50)" filter="url(#sh)">
+    <rect x="0" y="0" width="160" height="100" rx="12" fill="white" fill-opacity="0.9" stroke="#FF6B6B" stroke-width="1.5"/>
+    <g font-family="monospace" font-size="28" font-weight="bold" fill="#2D3436">
+      <text x="20" y="50">5</text>
+      <text x="52" y="50" fill="#FF6B6B">.</text>
+      <text x="72" y="50">5</text>
+      <text x="102" y="50" fill="#4ECDC4" opacity="0.5">×</text>
+      <text x="122" y="50">3</text>
+    </g>
+    <line x1="20" y1="70" x2="88" y2="70" stroke="#FF6B6B" stroke-width="2" stroke-dasharray="4,2"/>
+    <line x1="100" y1="70" x2="140" y2="70" stroke="#4ECDC4" stroke-width="2" stroke-dasharray="4,2"/>
+    <text x="20" y="90" font-size="10" fill="#636E72">整数部分</text>
+    <text x="90" y="90" font-size="10" fill="#4ECDC4">小数部分</text>
+  </g>
+  <!-- Equals arrow -->
+  <g transform="translate(240,95)" filter="url(#glow)">
+    <path d="M0,0 L30,0 M25,-5 L30,0 L25,5" stroke="#FF6B6B" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <text x="40" y="5" font-size="22" font-weight="bold" fill="#FF6B6B" font-family="monospace">16.5</text>
+  </g>
+  <!-- Coins (money visual) -->
+  <g transform="translate(310,50)">
+    <circle cx="30" cy="30" r="28" fill="#FFE66D" fill-opacity="0.3" stroke="#FFB347" stroke-width="2"/>
+    <text x="15" y="38" font-size="20" font-weight="bold" fill="#FF8C00" font-family="serif">¥</text>
+    <circle cx="75" cy="40" r="22" fill="#FFE66D" fill-opacity="0.25" stroke="#FFB347" stroke-width="1.5"/>
+    <text x="66" y="47" font-size="16" font-weight="bold" fill="#FF8C00" font-family="serif">¥</text>
+    <circle cx="110" cy="25" r="18" fill="#FFE66D" fill-opacity="0.2" stroke="#FFB347" stroke-width="1.5"/>
+    <text x="103" y="31" font-size="13" font-weight="bold" fill="#FF8C00" font-family="serif">¥</text>
+  </g>
+  <!-- Number line -->
+  <g transform="translate(40,200)" filter="url(#glow)">
+    <line x1="0" y1="30" x2="420" y2="30" stroke="#4ECDC4" stroke-width="2.5" stroke-linecap="round"/>
+    <polygon points="420,30 412,25 412,35" fill="#4ECDC4"/>
+    <g font-size="12" fill="#636E72" text-anchor="middle">
+      <text x="0" y="55">0</text><text x="84" y="55">1</text><text x="168" y="55">2</text>
+      <text x="252" y="55">3</text><text x="336" y="55">4</text><text x="420" y="55">5</text>
+    </g>
+    <g font-size="10" fill="#FF6B6B" text-anchor="middle">
+      <line x1="42" y1="25" x2="42" y2="35" stroke="#FF6B6B" stroke-width="1.5"/>
+      <text x="42" y="20">0.5</text>
+      <line x1="126" y1="25" x2="126" y2="35" stroke="#FF6B6B" stroke-width="1.5"/>
+      <text x="126" y="20">1.5</text>
+      <line x1="210" y1="25" x2="210" y2="35" stroke="#FF6B6B" stroke-width="1.5"/>
+      <text x="210" y="20">2.5</text>
+    </g>
+    <!-- Highlighted point -->
+    <circle cx="126" cy="30" r="5" fill="#FF6B6B" filter="url(#glow)"/>
+    <text x="126" y="75" font-size="11" font-weight="bold" fill="#FF6B6B" text-anchor="middle">5.5 × 3 = 16.5</text>
+  </g>
+  <!-- Decorative math symbols -->
+  <g font-size="20" opacity="0.1" fill="#4ECDC4">
+    <text x="420" y="180">∑</text><text x="450" y="220">π</text>
+    <text x="30" y="320">∫</text><text x="460" y="300">√</text>
+  </g>
+  <!-- Stars -->
+  <g fill="#FFE66D" opacity="0.3">
+    <polygon points="460,60 463,68 471,68 465,73 467,81 460,76 453,81 455,73 449,68 457,68"/>
+    <polygon points="30,150 32,155 37,155 33,158 34,163 30,160 26,163 27,158 23,155 28,155" transform="scale(0.7)"/>
+  </g>
+</svg>
